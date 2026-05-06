@@ -1,0 +1,13 @@
+# 忽略歷史資料、資料庫與敏感檔案
+salary_data.json
+salary_history.db
+pdf_records.json
+薪資明細表/
+*.docx
+*.pdf
+*.png
+
+# Python 暫存檔
+__pycache__/
+*.py[cod]
+*$py.class
